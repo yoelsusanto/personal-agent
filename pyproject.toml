@@ -1,0 +1,11 @@
+[project]
+name = "personal-agent"
+version = "0.1.0"
+description = "Experimental personal agent with OAuth"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-adk>=1.12.0",
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+]
